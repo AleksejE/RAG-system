@@ -32,10 +32,13 @@ import openpyxl
 from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.utils import get_column_letter
 
+from analytics.evaluate_retrieval import first_hit_rank
 from src.config.settings import settings
 
 ANALYTICS_DIR = Path(__file__).parent
 DEFAULT_GOLD_PATH = ANALYTICS_DIR / "gold_set.xlsx"
+# Article numbers that contain the answer to every gold set question (for MRR)
+ARTICLES_PATH = ANALYTICS_DIR / "gold_set_articles.json"
 RESULTS_DIR = ANALYTICS_DIR / "results"
 RESULTS_PATH = RESULTS_DIR / "ragas_results.json"
 REPORT_PATH = RESULTS_DIR / "ragas_report.xlsx"
@@ -51,6 +54,11 @@ METRICS: dict[str, str] = {
     "context_recall": "Найденные чанки содержат всё, что есть в эталонном ответе",
     "answer_correctness": "Ответ совпадает с эталонным по фактам и смыслу",
 }
+# Retrieval metric computed without an LLM from the articles of the retrieved chunks
+RETRIEVAL_METRICS: dict[str, str] = {
+    "MRR": "1 / место первого чанка из нужной статьи (0, если не найден); среднее = MRR",
+}
+REPORT_METRICS = {**METRICS, **RETRIEVAL_METRICS}
 
 
 def load_gold_set(path: Path) -> list[dict[str, Any]]:
@@ -240,6 +248,34 @@ def score_answers(items: list[dict[str, Any]]) -> None:
         time.sleep(settings.ragas_delay_sec)
 
 
+def add_reciprocal_ranks(items: list[dict[str, Any]], path: Path = ARTICLES_PATH) -> None:
+    """Compute the reciprocal rank of the first chunk from an expected article.
+
+    The value per question is ``1 / rank`` (0 if no expected article was
+    retrieved); the mean over questions is MRR. No LLM calls are needed: the
+    article numbers of the retrieved chunks are saved together with the answers.
+
+    Args:
+        items (list[dict[str, Any]]): Items with ``articles`` of retrieved chunks,
+            updated in place with the ``MRR`` field.
+        path (Path): JSON file with ``question`` and ``expected_articles`` items.
+    """
+    if not path.exists():
+        print(f"Нет файла {path.name}: MRR не посчитан")
+        return
+    expected = {
+        entry["question"]: entry["expected_articles"]
+        for entry in json.loads(path.read_text("utf-8"))
+    }
+    for item in items:
+        articles = expected.get(item["question"])
+        if not articles or "articles" not in item:
+            item["MRR"] = None
+            continue
+        rank = first_hit_rank(item["articles"], articles)
+        item["MRR"] = round(1 / rank, 3) if rank else 0.0
+
+
 def mean(values: list[Any]) -> float | None:
     """Average of the non-missing values.
 
@@ -265,8 +301,8 @@ def export_report(items: list[dict[str, Any]], path: Path = REPORT_PATH) -> None
     k = max((len(item.get("contexts", [])) for item in items), default=settings.top_k_results)
     columns = ["№", "Вопрос", "Эталонный ответ"]
     columns += [f"Чанк {i}" for i in range(1, k + 1)]
-    columns += ["Ответ нейросети", *METRICS]
-    widths = [5, 40, 45] + [45] * k + [60] + [14] * len(METRICS)
+    columns += ["Ответ нейросети", *REPORT_METRICS]
+    widths = [5, 40, 45] + [45] * k + [60] + [14] * len(REPORT_METRICS)
 
     workbook = openpyxl.Workbook()
     sheet = workbook.active
@@ -276,10 +312,11 @@ def export_report(items: list[dict[str, Any]], path: Path = REPORT_PATH) -> None
         chunks = item.get("contexts", []) + [""] * (k - len(item.get("contexts", [])))
         sheet.append(
             [n, item["question"], item["reference"], *chunks, item.get("answer", "")]
-            + [item.get(name) for name in METRICS]
+            + [item.get(name) for name in REPORT_METRICS]
         )
     sheet.append(
-        ["", "Среднее", "", *[""] * k, ""] + [mean([i.get(m) for i in items]) for m in METRICS]
+        ["", "Среднее", "", *[""] * k, ""]
+        + [mean([i.get(m) for i in items]) for m in REPORT_METRICS]
     )
 
     header_fill = PatternFill("solid", fgColor="DDEBF7")
@@ -297,7 +334,7 @@ def export_report(items: list[dict[str, Any]], path: Path = REPORT_PATH) -> None
 
     summary = workbook.create_sheet("Сводка")
     summary.append(["Метрика", "Среднее", "Посчитано вопросов", "Что показывает"])
-    for name, description in METRICS.items():
+    for name, description in REPORT_METRICS.items():
         values = [item.get(name) for item in items]
         counted = sum(not is_missing(v) for v in values)
         summary.append([name, mean(values), f"{counted}/{len(items)}", description])
@@ -338,8 +375,9 @@ def main() -> None:
     if not args.export_only and generate_answers(items):
         score_answers(items)
 
+    add_reciprocal_ranks(items)
     export_report(items)
-    for name in METRICS:
+    for name in REPORT_METRICS:
         print(f"{name:<20} {mean([item.get(name) for item in items])}")
 
 
