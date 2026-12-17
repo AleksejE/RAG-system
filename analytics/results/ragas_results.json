@@ -428,8 +428,8 @@
     "faithfulness": 0.333,
     "answer_relevancy": 0.838,
     "context_precision": 0.867,
-    "context_recall": null,
-    "answer_correctness": null
+    "context_recall": 1.0,
+    "answer_correctness": 0.512
   },
   {
     "question": "What is the minimum age for a citizen to exercise rights and duties in full?",
@@ -449,11 +449,11 @@
       "78",
       "110"
     ],
-    "faithfulness": null,
-    "answer_relevancy": null,
-    "context_precision": null,
-    "context_recall": null,
-    "answer_correctness": null
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.807,
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "answer_correctness": 0.707
   },
   {
     "question": "Is censorship banned?",
@@ -473,11 +473,11 @@
       "34",
       "37"
     ],
-    "faithfulness": null,
+    "faithfulness": 0.667,
     "answer_relevancy": 0.887,
-    "context_precision": null,
-    "context_recall": null,
-    "answer_correctness": null
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "answer_correctness": 0.496
   },
   {
     "question": "I was arrested. How long can I be detained without a court decision?",
@@ -497,11 +497,11 @@
       "49",
       "48"
     ],
-    "faithfulness": null,
+    "faithfulness": 1.0,
     "answer_relevancy": 0.818,
-    "context_precision": null,
-    "context_recall": null,
-    "answer_correctness": null
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "answer_correctness": 0.701
   },
   {
     "question": "Can the police enter my home without my consent?",
@@ -521,11 +521,11 @@
       "35",
       "29"
     ],
-    "faithfulness": null,
-    "answer_relevancy": null,
-    "context_precision": null,
-    "context_recall": null,
-    "answer_correctness": null
+    "faithfulness": 0.375,
+    "answer_relevancy": 1.0,
+    "context_precision": 0.806,
+    "context_recall": 0.5,
+    "answer_correctness": 0.895
   },
   {
     "question": "Do I have the right to a lawyer if I am detained?",
@@ -545,11 +545,11 @@
       "35",
       "47"
     ],
-    "faithfulness": null,
-    "answer_relevancy": null,
-    "context_precision": null,
-    "context_recall": null,
-    "answer_correctness": null
+    "faithfulness": 0.5,
+    "answer_relevancy": 0.862,
+    "context_precision": 1.0,
+    "context_recall": 0.5,
+    "answer_correctness": 0.983
   },
   {
     "question": "Am I obliged to testify against myself?",
@@ -569,11 +569,11 @@
       "22",
       "120"
     ],
-    "faithfulness": null,
-    "answer_relevancy": null,
-    "context_precision": null,
-    "context_recall": null,
-    "answer_correctness": null
+    "faithfulness": 0.667,
+    "answer_relevancy": 0.747,
+    "context_precision": 1.0,
+    "context_recall": 0.5,
+    "answer_correctness": 0.81
   },
   {
     "question": "Can my phone calls be intercepted without my knowledge?",
@@ -593,11 +593,11 @@
       "29",
       "22"
     ],
-    "faithfulness": null,
-    "answer_relevancy": null,
-    "context_precision": null,
-    "context_recall": null,
-    "answer_correctness": null
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.713,
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "answer_correctness": 0.789
   },
   {
     "question": "What rights do I have if I am accused of a crime?",
@@ -617,11 +617,11 @@
       "22",
       "50"
     ],
-    "faithfulness": null,
-    "answer_relevancy": null,
-    "context_precision": null,
-    "context_recall": null,
-    "answer_correctness": null
+    "faithfulness": 0.857,
+    "answer_relevancy": 0.897,
+    "context_precision": 0.5,
+    "context_recall": 1.0,
+    "answer_correctness": 0.267
   },
   {
     "question": "Can I be convicted twice for the same crime?",
@@ -641,11 +641,11 @@
       "22",
       null
     ],
-    "faithfulness": null,
-    "answer_relevancy": null,
-    "context_precision": null,
-    "context_recall": null,
-    "answer_correctness": null
+    "faithfulness": 0.667,
+    "answer_relevancy": 0.923,
+    "context_precision": 1.0,
+    "context_recall": 0.5,
+    "answer_correctness": 0.515
   },
   {
     "question": "Do I have the right to free medical care?",
@@ -665,11 +665,11 @@
       "37",
       "48"
     ],
-    "faithfulness": null,
-    "answer_relevancy": null,
-    "context_precision": null,
-    "context_recall": null,
-    "answer_correctness": null
+    "faithfulness": 0.75,
+    "answer_relevancy": 0.818,
+    "context_precision": 1.0,
+    "context_recall": 0.5,
+    "answer_correctness": 0.717
   },
   {
     "question": "Do I have the right to free education?",
@@ -689,11 +689,11 @@
       "26",
       "29"
     ],
-    "faithfulness": null,
-    "answer_relevancy": null,
-    "context_precision": null,
-    "context_recall": null,
-    "answer_correctness": null
+    "faithfulness": 0.667,
+    "answer_relevancy": 0.744,
+    "context_precision": 1.0,
+    "context_recall": 0.5,
+    "answer_correctness": 0.401
   },
   {
     "question": "Can I be forced to work?",
@@ -713,11 +713,11 @@
       "30",
       "22"
     ],
-    "faithfulness": null,
-    "answer_relevancy": null,
-    "context_precision": null,
-    "context_recall": null,
-    "answer_correctness": null
+    "faithfulness": 0.667,
+    "answer_relevancy": 0.784,
+    "context_precision": 1.0,
+    "context_recall": 0.5,
+    "answer_correctness": 0.952
   },
   {
     "question": "What is the minimum wage I can receive?",
@@ -737,11 +737,11 @@
       "37",
       "71"
     ],
-    "faithfulness": null,
-    "answer_relevancy": null,
-    "context_precision": null,
-    "context_recall": null,
-    "answer_correctness": null
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.686,
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "answer_correctness": 0.552
   },
   {
     "question": "Do I have the right to strike?",
@@ -760,7 +760,12 @@
       "30",
       "22",
       "35"
-    ]
+    ],
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.855,
+    "context_precision": 1.0,
+    "context_recall": 0.5,
+    "answer_correctness": 0.785
   },
   {
     "question": "Can I be deprived of my property without a court decision?",
@@ -779,7 +784,12 @@
       "47",
       "25",
       "50"
-    ]
+    ],
+    "faithfulness": 0.5,
+    "answer_relevancy": 0.927,
+    "context_precision": 0.75,
+    "context_recall": 0.5,
+    "answer_correctness": 0.967
   },
   {
     "question": "Do I have the right to housing?",
@@ -798,7 +808,12 @@
       "35",
       "43",
       "25"
-    ]
+    ],
+    "faithfulness": 0.667,
+    "answer_relevancy": 0.782,
+    "context_precision": 0.7,
+    "context_recall": 0.667,
+    "answer_correctness": 0.961
   },
   {
     "question": "Can I leave Russia freely?",
@@ -817,7 +832,12 @@
       "110",
       "61",
       "71"
-    ]
+    ],
+    "faithfulness": 0.667,
+    "answer_relevancy": 0.765,
+    "context_precision": 1.0,
+    "context_recall": 0.667,
+    "answer_correctness": null
   },
   {
     "question": "Can I choose my own religion?",
