@@ -1,0 +1,1002 @@
+[
+  {
+    "question": "What form of government does the Russian Federation have?",
+    "reference": "A republican form of government.",
+    "answer": "The Constitution states that the Russian Federation is “a democratic federal law‑governed State with a republican form of government” (Article 1). (Article 1)",
+    "contexts": [
+      "Article 1\n1. The Russian Federation - Russia is a democratic federal law-governed State with a republican form of government.\n2. The names \"Russian Federation\" and \"Russia\" shall be equal.",
+      "Article 110\n1. Executive power in the Russian Federation shall be exercised by the Government of the Russian Federation under the general direction of the President of the Russian Federation*.\n2. The Government of the Russian Federation consists of the Chairman of the Government of the Russian Federation, Deputy Chairman of the Government of the Russian Federation and federal ministers.",
+      "Article 118\n3. The judicial system of the Russian Federation shall be provided for in the Constitution of the Russian Federation and a federal constitutional law. The judicial system of the Russian Federation consists of the Constitutional Court of the Russian Federation, the Supreme Court of the Russian Federation, federal courts of general jurisdiction, arbitration courts, justices of the peace of the constituent entities of the Russian Federation. It is prohibited to set up extraordinary courts*.",
+      "Concluding and Transitional Provisions\n4. The Council of Ministers (Government) of the Russian Federation from the moment when this Constitution comes into force shall acquire the rights, obligations and responsibilities of the Government of the Russian Federation fixed by the Constitution of the Russian Federation and from then shall be called the Government of the Russian Federation.\n5. The courts of the Russian Federation shall administer justice according to their powers fixed by this Constitution.",
+      "Article 113*\nThe Chairman of the Government of the Russian Federation shall organise the work of the Government of the Russian Federation in accordance with the Constitution of the Russian Federation, federal laws, decrees, orders and instructions of the President of the Russian Federation. The Chairman of the Government of the Russian Federation shall be accountable in person before the President of the Russian Federation for the execution of the powers vested in the Government of the Russian Federation."
+    ],
+    "articles": [
+      "1",
+      "110",
+      "118",
+      null,
+      "113"
+    ],
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.775,
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "answer_correctness": 0.545,
+    "MRR": 1.0
+  },
+  {
+    "question": "What is the other name of the Russian Federation?",
+    "reference": "Russia",
+    "answer": "The Constitution states that the name “Russia” is equal to “Russian Federation” (Article 1, 2).",
+    "contexts": [
+      "Article 1\n1. The Russian Federation - Russia is a democratic federal law-governed State with a republican form of government.\n2. The names \"Russian Federation\" and \"Russia\" shall be equal.",
+      "Article 70*\n1. The state flag, coat of arms and anthem of the Russian Federation, their description and the procedure for their official use shall be provided for in a federal constitutional law.\n2. The capital of the Russian Federation is the City of Moscow. The status of the capital shall be provided for in a federal law. Another city designated by a federal constitutional law may be the permanent venue of certain federal bodies of state authority.",
+      "Article 67.1*\n1. On its territory the Russian Federation is the legal successor of the USSR, and also the legal successor (the successor state) of the USSR with regard to membership in international organisations, their agencies, participation in international treaties and also in respect of the liabilities and assets of the USSR envisaged by international treaties of the USSR outside the territory of the Russian Federation.",
+      "Article 5\n1. The Russian Federation consists of Republics, territories, regions, cities of federal importance, an autonomous region and autonomous areas - equal constituent entities of the Russian Federation.\n2. A republic (State) shall have its own constitution and legislation. A territory, region, city of federal importance, autonomous region, and autonomous area shall have its charter and legislation.",
+      "Article 71\nThe jurisdiction of the Russian Federation includes:\na) adoption and amending of the Constitution of the Russian Federation and federal laws, control over their observance;\nb) federal structure and the territory of the Russian Federation;\nc) regulation and protection of the rights and freedoms of man and citizen; citizenship in the Russian Federation, regulation and protection of the rights of national minorities;"
+    ],
+    "articles": [
+      "1",
+      "70",
+      "67.1",
+      "5",
+      "71"
+    ],
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.78,
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "answer_correctness": 0.615,
+    "MRR": 1.0
+  },
+  {
+    "question": "What is the capital of Russia?",
+    "reference": "Moscow.",
+    "answer": "The capital of the Russian Federation is the City of Moscow (Article 70).",
+    "contexts": [
+      "Article 70*\n1. The state flag, coat of arms and anthem of the Russian Federation, their description and the procedure for their official use shall be provided for in a federal constitutional law.\n2. The capital of the Russian Federation is the City of Moscow. The status of the capital shall be provided for in a federal law. Another city designated by a federal constitutional law may be the permanent venue of certain federal bodies of state authority.",
+      "Article 131\n3. Specifics of the implementation of public authority on the territories of the federally significant cities, the administrative centres (capitals) of the constituent entities of the Russian Federation, as well as on other territories may be provided for in federal law*.",
+      "Article 65\nMoscow, St. Petersburg, and Sevastopol*(16) - federally significant cities;\nJewish Autonomous Region;\nNenets Autonomous Area, Khanty-Mansi Autonomous Area - Yugra*(17), Chukotka Autonomous Area, and Yamalo-Nenets Autonomous Area.\n2. The admission to the Russian Federation and the creation within it of a new constituent entity shall be carried out according to the rules provided for in the federal constitutional law.",
+      "Article 1\n1. The Russian Federation - Russia is a democratic federal law-governed State with a republican form of government.\n2. The names \"Russian Federation\" and \"Russia\" shall be equal.",
+      "Article 103\nb) resolution of the issue of confidence in the Government of the Russian Federation;\nc) hearing of annual reports of the Government of the Russian Federation on the results of its activity, including on issues raised by the State Duma*(21);\nd) appointment and dismissal of the Chairman of the Central Bank of the Russian Federation;\nd.1) hearing the annual reports of the Central Bank of the Russian Federation*;"
+    ],
+    "articles": [
+      "70",
+      "131",
+      "65",
+      "1",
+      "103"
+    ],
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.921,
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "answer_correctness": 0.908,
+    "MRR": 1.0
+  },
+  {
+    "question": "How many deputies are in the State Duma?",
+    "reference": "450.",
+    "answer": "The State Duma consists of **450 deputies** (Article 95*, point 7).",
+    "contexts": [
+      "Article 96\n1. The State Duma shall be elected for a term of five years*(20).\n2. The rules for forming the Council of the Federation and the rules for electing deputies to the State Duma shall be introduced by federal laws.",
+      "Article 97\n2. One and the same person shall not simultaneously be a senator of the Russian Federation and a deputy of the State Duma. A deputy of the State Duma shall not be a deputy of other representative bodies of state authority and local government bodies*.\n3. Deputies of the State Duma shall work on a permanent professional basis. Deputies of the State Duma may not be employed in state service, engage in other paid activities, except for teaching, scientific and other creative work.",
+      "Article 101\n1. The Council of the Federation shall elect from among its deputies the Chairman of the Council of the Federation and his deputies. The State Duma shall elect from among its deputies the Chairman of the State Duma and his deputies.\n2. The Chairman of the Council of the Federation and his deputes, the Chairman of the State Duma and his deputies chair sittings and shall be in charge of the internal routine work of the respective chamber.\n3. The Council of the Federation and the State Duma shall set up committees and commissions, hold parliamentary hearings on issues in their authority.",
+      "Article 95*\n5. Citizens that have rendered a distinguished service to the country in the sphere of state and public activities may be appointed as representatives of the Russian Federation in the Federation Council executing the powers of senators the Russian Federation for life.\n6. Representatives of the Russian Federation in the Federation Council, except for the representatives of the Russian Federation who execute the powers of senators of the Russian Federation for life, shall be appointed for a six-year term.\n7. The State Duma shall consist of 450 deputies.",
+      "Article 103\n3. Resolutions of the State Duma shall be adopted by a majority of the total number of the deputies of the State Duma, if other rules for adopting decisions are not stipulated by the Constitution of the Russian Federation."
+    ],
+    "articles": [
+      "96",
+      "97",
+      "101",
+      "95",
+      "103"
+    ],
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.99,
+    "context_precision": 0.25,
+    "context_recall": 1.0,
+    "answer_correctness": 0.634,
+    "MRR": 0.25
+  },
+  {
+    "question": "What is the monetary unit in Russia?",
+    "reference": "The rouble.",
+    "answer": "The monetary unit in the Russian Federation is the rouble (Article 75).",
+    "contexts": [
+      "Article 75*\n1. The rouble is the monetary unit in the Russian Federation. Issue of money is the exclusive prerogative of the Central Bank of the Russian Federation. It is prohibited to introduce and issue other currencies in the Russian Federation.\n2. The basic function of the Central Bank is to protect and ensure the stability of the rouble, and it shall carry it out independently of other bodies of state authority.\n3. A system of the taxes levied for the federal budget, and the general principles of taxation and collection of fees in the Russian Federation shall be provided for in a federal law.",
+      "Article 1\n1. The Russian Federation - Russia is a democratic federal law-governed State with a republican form of government.\n2. The names \"Russian Federation\" and \"Russia\" shall be equal.",
+      "Article 70*\n1. The state flag, coat of arms and anthem of the Russian Federation, their description and the procedure for their official use shall be provided for in a federal constitutional law.\n2. The capital of the Russian Federation is the City of Moscow. The status of the capital shall be provided for in a federal law. Another city designated by a federal constitutional law may be the permanent venue of certain federal bodies of state authority.",
+      "Article 110\n. In the procedure provided for in a federal law the Chairman of the Government of the Russian Federation, Deputy Chairmen of the Government of the Russian Federation, federal ministers, other heads of federal executive bodies shall be prohibited to open and have accounts (deposits), keep money in cash and valuables in foreign banks located outside the territory of the Russian Federation*.",
+      "Article 103\nb) resolution of the issue of confidence in the Government of the Russian Federation;\nc) hearing of annual reports of the Government of the Russian Federation on the results of its activity, including on issues raised by the State Duma*(21);\nd) appointment and dismissal of the Chairman of the Central Bank of the Russian Federation;\nd.1) hearing the annual reports of the Central Bank of the Russian Federation*;"
+    ],
+    "articles": [
+      "75",
+      "1",
+      "70",
+      "110",
+      "103"
+    ],
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.961,
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "answer_correctness": 0.923,
+    "MRR": 1.0
+  },
+  {
+    "question": "Who is the head of the State?",
+    "reference": "The President of the Russian Federation.",
+    "answer": "The head of the State is the President of the Russian Federation (Article 80).",
+    "contexts": [
+      "Article 80\n1. The President of the Russian Federation shall be the head of the State.",
+      "Article 78\n5. The office of the head of a federal state body may be held by a Russian Federation citizen who has attained the age of 30 years, does not have citizenship of a foreign state or a residence permit or another document confirming the Russian Federation citizen's right to permanently reside on the territory of a foreign state. In the procedure provided for in a federal law it is prohibited for the head of a federal state body to open and have accounts (deposits), keep money in cash and valuables in foreign banks located outside the territory of the Russian Federation*.",
+      "Article 80\n3. According to the Constitution of the Russian Federation and federal laws the President of the Russian Federation shall determine the guidelines of the internal and foreign policies of the State.\n4. As the head of the State the President of the Russian Federation represent the Russian Federation within the country and in international relations.",
+      "Article 11\n1. State power in the Russian Federation shall be exercised by the President of the Russian Federation, the Federal Assembly (the Council of the Federation and the State Duma), the Government of the Russian Federation, and the courts of the Russian Federation.\n2. State power in the constituent entities of the Russian Federation shall be exercised by the bodies of state authority created by them.",
+      "Article 110\n1. Executive power in the Russian Federation shall be exercised by the Government of the Russian Federation under the general direction of the President of the Russian Federation*.\n2. The Government of the Russian Federation consists of the Chairman of the Government of the Russian Federation, Deputy Chairman of the Government of the Russian Federation and federal ministers."
+    ],
+    "articles": [
+      "80",
+      "78",
+      "80",
+      "11",
+      "110"
+    ],
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.764,
+    "context_precision": 0.804,
+    "context_recall": 1.0,
+    "answer_correctness": 0.692,
+    "MRR": 1.0
+  },
+  {
+    "question": "How many judges are in the Constitutional Court?",
+    "reference": "11.",
+    "answer": "The Constitution states that the Constitutional Court of the Russian Federation shall consist of **11 judges** (Article 125).",
+    "contexts": [
+      "Article 125\n. The Constitutional Court of the Russian Federation shall consist of 11 judges, including the Chairman of the Constitutional Court of the Russian Federation and a deputy thereof*.",
+      "Article 83\nf) present nominees to the Federation Council for appointment as Chairman of the Constitutional Court of the Russian Federation, Deputy Chairman of the Constitutional Court of the Russian Federation and Judges of the Constitutional Court of the Russian Federation, Chairman of the Supreme Court of the Russian Federation, Deputy Chairmen of the Supreme Court of the Russian Federation and judges of the Supreme Court of the Russian Federation; shall appoint the chairmen, deputy chairmen and judges of other federal courts;*",
+      "Article 128*\n1. The Chairman of the Constitutional Court of the Russian Federation, a Deputy Chairman of the Constitutional Court of the Russian Federation and judges of the Constitutional Court of the Russian Federation, the Chairman of the Supreme Court of the Russian Federation, Deputy Chairmen of the Supreme Court of the Russian Federation and judges of the Supreme Court of the Russian Federation shall be appointed by the Federation Council on a proposal of the President of the Russian Federation.",
+      "Article 102\ng) appointment on a proposal of the President of the Russian Federation of the Chairman of the Constitutional Court of the Russian Federation, a Deputy Chairman of the Constitutional Court of the Russian Federation and judges of the Constitutional Court of the Russian Federation, the Chairman of the Supreme Court of the Russian Federation, Deputy Chairmen of the Supreme Court of the Russian Federation and judges of the Supreme Court of the Russian Federation*;",
+      "Article 118\n3. The judicial system of the Russian Federation shall be provided for in the Constitution of the Russian Federation and a federal constitutional law. The judicial system of the Russian Federation consists of the Constitutional Court of the Russian Federation, the Supreme Court of the Russian Federation, federal courts of general jurisdiction, arbitration courts, justices of the peace of the constituent entities of the Russian Federation. It is prohibited to set up extraordinary courts*."
+    ],
+    "articles": [
+      "125",
+      "83",
+      "128",
+      "102",
+      "118"
+    ],
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.847,
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "answer_correctness": 0.842,
+    "MRR": 1.0
+  },
+  {
+    "question": "Is forced labour prohibited?",
+    "reference": "Yes, forced labour shall be prohibited.",
+    "answer": "Yes. Article 37, paragraph 2 states: “Forced labour shall be prohibited.” (Article 37)",
+    "contexts": [
+      "Article 37\n1. Labour is free. Everyone shall have the right to freely use his labour capabilities, to choose the type of activity and profession.\n2. Forced labour shall be prohibited.\n3. Everyone shall have the right to labour conditions meeting the safety and hygiene requirements, to labour remuneration without any discrimination whatsoever and to wages and salaries not lower than the minimum provided for in federal law, as well as the right to protection against unemployment.",
+      "Article 34\n1. Everyone shall have the right to free use of his abilities and property for entrepreneurial and economic activities not prohibited by law.\n2. Economic activity aimed at monopolisation and unfair competition shall not be allowed.",
+      "Article 114\nf.3) assist in the development of entrepreneurship and private initiative*;\nf.4) ensure the implementation of the principles of social partnership in the sphere of regulation of labour relations and other relations directly connected with them*;\nf.5) take measures for creation of favourable conditions for the livelihood of the population, alleviation of the negative effects of economic and other activities on the environment, conservation of the unique natural and biological diversity of the country, shape up responsible attitudes in society to animals*;",
+      "Article 21\n1. Human dignity shall be protected by the State. Nothing may serve as a basis for its derogation.\n2. No one shall be subject to torture, violence or other cruel or humiliating treatment or punishment. No one may be subject to medical, scientific and other experiments without voluntary consent.",
+      "Article 37\n4. Recognition shall be given to the right to individual and collective labour disputes with the use of methods for their resolution provided for in federal laws, including the right to strike.\n5. Everyone shall have the right to rest and leisure. Those working under labour contracts shall be guaranteed a fixed duration of working time, days off and holidays, and annual paid leave provided for in federal laws."
+    ],
+    "articles": [
+      "37",
+      "34",
+      "114",
+      "21",
+      "37"
+    ],
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.766,
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "answer_correctness": 0.207,
+    "MRR": 1.0
+  },
+  {
+    "question": "Is the home inviolable?",
+    "reference": "Yes, the home shall be inviolable.",
+    "answer": "Yes. According to Article 25 of the Constitution, “The home shall be inviolable. No one shall have the right to enter a home against the will of those living there, except for the cases provided for by a federal law or by court decision.” (Article 25)",
+    "contexts": [
+      "Article 25\nThe home shall be inviolable. No one shall have the right to enter a home against the will of those living there, except for the cases provided for by a federal law or by court decision.",
+      "Article 40\n1. Everyone shall have the right to a home. No one may be arbitrarily deprived of his or her home.\n2. The bodies of state authority and local self-government shall encourage housing construction and create conditions for exercising the right to a home.\n3. Low-income people and other persons mentioned in the law and in need of a home shall receive it gratis or for reasonable payment from the state, municipal and other housing stocks according to the norms provided for in the law.",
+      "Article 35\n1. The right of private property shall be protected by law.\n2. Everyone shall have the right to have property, possess, use and dispose of it both personally and jointly with other people.\n3. No one may be deprived of property otherwise than by a court decision. Forced confiscation of property for state needs may be carried out only with the condition that preliminary and complete compensation.\n4. The right of inheritance shall be guaranteed.",
+      "Article 23\n1. Everyone shall have the right to the inviolability of private life, personal and family secrets, the protection of one's honour and good name.\n2. Everyone shall have the right to privacy of correspondence, of telephone conversations, postal, telegraph and other messages. Limitations of this right shall be allowed only by court decision.",
+      "Article 49\n1. Everyone accused of committing a crime shall be considered innocent until his guilt is proved according to the rules fixed by the federal law and confirmed by the sentence of a court which has come into legal force.\n2. The accused shall not be obliged to prove his innocence.\n3. Unresolvable doubts about the guilt of a person shall be interpreted in favour of the accused."
+    ],
+    "articles": [
+      "25",
+      "40",
+      "35",
+      "23",
+      "49"
+    ],
+    "faithfulness": 0.75,
+    "answer_relevancy": 0.77,
+    "context_precision": 0.917,
+    "context_recall": 1.0,
+    "answer_correctness": 0.684,
+    "MRR": 1.0
+  },
+  {
+    "question": "Is the Russian Federation a secular state?",
+    "reference": "Yes, the Russian Federation is a secular state.",
+    "answer": "Yes. The Constitution states, “The Russian Federation is a secular state.” (Article 14).",
+    "contexts": [
+      "Article 14\n1. The Russian Federation is a secular state. No state or obligatory religion may be established.\n2. Religious associations shall be separate from the State and shall be equal before the law.",
+      "Article 1\n1. The Russian Federation - Russia is a democratic federal law-governed State with a republican form of government.\n2. The names \"Russian Federation\" and \"Russia\" shall be equal.",
+      "Article 7\n1. The Russian Federation is a social State whose policy is aimed at creating conditions for a worthy life and the unhindered development of man.\n2. In the Russian Federation the labour and health of people shall be protected, guaranteed minimum wages and salaries shall be established, state support ensured for the family, maternity, paternity and childhood, for disabled persons and the elderly, a system of social services developed, state pensions, allowances and other social security guarantees shall be established.",
+      "Article 13\n1. In the Russian Federation ideological diversity shall be recognised.\n2. No state or obligatory ideology may be established as the only one.\n3. In the Russian Federation political diversity and the multi-party system shall be recognised.\n4. Public associations shall be equal before the law.",
+      "Article 118\n3. The judicial system of the Russian Federation shall be provided for in the Constitution of the Russian Federation and a federal constitutional law. The judicial system of the Russian Federation consists of the Constitutional Court of the Russian Federation, the Supreme Court of the Russian Federation, federal courts of general jurisdiction, arbitration courts, justices of the peace of the constituent entities of the Russian Federation. It is prohibited to set up extraordinary courts*."
+    ],
+    "articles": [
+      "14",
+      "1",
+      "7",
+      "13",
+      "118"
+    ],
+    "faithfulness": 0.667,
+    "answer_relevancy": 0.951,
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "answer_correctness": 0.526,
+    "MRR": 1.0
+  },
+  {
+    "question": "What is the state language of the Russian Federation?",
+    "reference": "The Russian language is the state language of the Russian Federation.",
+    "answer": "The state language of the Russian Federation is the Russian language (Article 68).",
+    "contexts": [
+      "Article 68*\n1. The Russian language is the state language of the Russian Federation on its entire territory as the language of the state-forming people being a part of the multi-national union of the peoples of the Russian Federation, which are equal in rights.\n2. The republics have the right to establish their state languages. In bodies of state authority, local government bodies and in the state institutions of the republics they shall be used along with the state language of the Russian Federation.",
+      "Article 1\n1. The Russian Federation - Russia is a democratic federal law-governed State with a republican form of government.\n2. The names \"Russian Federation\" and \"Russia\" shall be equal.",
+      "Article 68*\n3. The Russian Federation shall guarantee the right to preserve the mother tongue and create conditions for the study and development thereof for all its peoples.\n4. Culture in the Russian Federation is a unique heritage of its multi-ethnic people. Culture shall be supported and protected by the state.",
+      "Article 70*\n1. The state flag, coat of arms and anthem of the Russian Federation, their description and the procedure for their official use shall be provided for in a federal constitutional law.\n2. The capital of the Russian Federation is the City of Moscow. The status of the capital shall be provided for in a federal law. Another city designated by a federal constitutional law may be the permanent venue of certain federal bodies of state authority.",
+      "Article 80\n1. The President of the Russian Federation shall be the head of the State."
+    ],
+    "articles": [
+      "68",
+      "1",
+      "68",
+      "70",
+      "80"
+    ],
+    "faithfulness": 1.0,
+    "answer_relevancy": 1.0,
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "answer_correctness": 0.731,
+    "MRR": 1.0
+  },
+  {
+    "question": "How long is the State Duma elected for?",
+    "reference": "The State Duma shall be elected for a term of five years.",
+    "answer": "The State Duma is elected for a term of five years (Article 96).",
+    "contexts": [
+      "Article 96\n1. The State Duma shall be elected for a term of five years*(20).\n2. The rules for forming the Council of the Federation and the rules for electing deputies to the State Duma shall be introduced by federal laws.",
+      "Article 99\n1. The Federal Assembly shall work on a permanent basis.\n2. The State Duma shall be convened at its first sitting on the thirtieth day after the elections. The President of the Russian Federation may convene a sitting of the State Duma earlier than the mentioned time.\n3. The first session of the State Duma shall be opened by the oldest deputy.\n4. From the time the State Duma of a new convocation begins to work the mandate of the State Duma of the previous convocation shall expire.",
+      "Article 95*\n5. Citizens that have rendered a distinguished service to the country in the sphere of state and public activities may be appointed as representatives of the Russian Federation in the Federation Council executing the powers of senators the Russian Federation for life.\n6. Representatives of the Russian Federation in the Federation Council, except for the representatives of the Russian Federation who execute the powers of senators of the Russian Federation for life, shall be appointed for a six-year term.\n7. The State Duma shall consist of 450 deputies.",
+      "Article 109\n1. In the cases envisaged by Articles 111, 112 and 117 of the Constitution of the Russian Federation the State Duma may be dissolved by the President of the Russian Federation*.\n2. If the State Duma is dissolved, the President of the Russian Federation shall appoint the date of election so that a newly-elected State Duma can meet not later than four months since the moment of dissolution.\n3. The State Duma may not be dissolved on the grounds envisaged in Article 117 of the Constitution of the Russian Federation within a year after it was elected.",
+      "Article 97\n1. A citizen of the Russian Federation is deemed eligible for being elected to the State Duma, provided that such citizen has attained the age of 21 years, has the right to take part in election, permanently resides in the Russian Federation, does not have the citizenship of a foreign state or a residence permit or another document confirming the Russian Federation citizen's right to permanently reside on the territory of a foreign state"
+    ],
+    "articles": [
+      "96",
+      "99",
+      "95",
+      "109",
+      "97"
+    ],
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.93,
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "answer_correctness": 0.734,
+    "MRR": 1.0
+  },
+  {
+    "question": "How long is the President of the Russian Federation elected for?",
+    "reference": "The President of the Russian Federation shall be elected for a six-year term.",
+    "answer": "The President of the Russian Federation is elected for a six‑year term. (Article 81)",
+    "contexts": [
+      "Article 81*\n1. The President of the Russian Federation shall be elected for a six-year term by the citizens of the Russian Federation on the basis of universal equal and direct suffrage by secret ballot.",
+      "Article 92\n2. The President of the Russian Federation shall cease to exercise his powers short of the term in the case of his resignation, consistent inability because of health reasons to exercise the powers vested in him or in case of impeachment. In this case the election of the President of the Russian Federation shall take place not later than three months from the termination of the powers short of the term.",
+      "Article 81*\n2. Eligible for the office of President of the Russian Federation shall be a Russian Federation citizen who has attained the age of 35 years, has been permanently residing in the Russian Federation for at least 25 years, does not have and has not had earlier citizenship of a foreign state or a residence permit or another document confirming the Russian Federation citizen's right to permanently reside on the territory of a foreign state",
+      "Article 81*\n. The provision of Part 3 of Article 81 of the Constitution of the Russian Federation limiting the number of terms during which one and the same person may hold the office of President of the Russian Federation is applicable to the person who has held and/or who holds the office of President of the Russian Federation with no account being taken of the number of terms during which he has held and/or holds that office as of the time of entry into force of the Amendment to the Constitution of the Russian Federation whereby the relevant limitation is introduced, and shall not preclude for him to",
+      "Article 81*\n3. One and the same person shall not hold the office of President of the Russian Federation for more than two terms."
+    ],
+    "articles": [
+      "81",
+      "92",
+      "81",
+      "81",
+      "81"
+    ],
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.955,
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "answer_correctness": 0.981,
+    "MRR": 1.0
+  },
+  {
+    "question": "What is the minimum age to be eligible for the office of President?",
+    "reference": "A citizen who has attained the age of 35 years.",
+    "answer": "The Constitution sets the minimum age at **35 years**. (Article 81)",
+    "contexts": [
+      "Article 81*\n2. Eligible for the office of President of the Russian Federation shall be a Russian Federation citizen who has attained the age of 35 years, has been permanently residing in the Russian Federation for at least 25 years, does not have and has not had earlier citizenship of a foreign state or a residence permit or another document confirming the Russian Federation citizen's right to permanently reside on the territory of a foreign state",
+      "Article 110\n4. Eligible for the office of Chairman of the Government of the Russian Federation, Deputy Chairman of the Government of the Russian Federation, federal minister and another head of a federal executive body of authority shall be a Russian Federation citizen who has attained the age of 30 years, does not have the citizenship of a foreign state or a residence permit or another document confirming the Russian Federation citizen's right to permanently reside on the territory of a foreign state",
+      "Article 78\n5. The office of the head of a federal state body may be held by a Russian Federation citizen who has attained the age of 30 years, does not have citizenship of a foreign state or a residence permit or another document confirming the Russian Federation citizen's right to permanently reside on the territory of a foreign state. In the procedure provided for in a federal law it is prohibited for the head of a federal state body to open and have accounts (deposits), keep money in cash and valuables in foreign banks located outside the territory of the Russian Federation*.",
+      "Article 81*\n. The provision of Part 3 of Article 81 of the Constitution of the Russian Federation limiting the number of terms during which one and the same person may hold the office of President of the Russian Federation is applicable to the person who has held and/or who holds the office of President of the Russian Federation with no account being taken of the number of terms during which he has held and/or holds that office as of the time of entry into force of the Amendment to the Constitution of the Russian Federation whereby the relevant limitation is introduced, and shall not preclude for him to",
+      "Article 81*\n1. The President of the Russian Federation shall be elected for a six-year term by the citizens of the Russian Federation on the basis of universal equal and direct suffrage by secret ballot."
+    ],
+    "articles": [
+      "81",
+      "110",
+      "78",
+      "81",
+      "81"
+    ],
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.816,
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "answer_correctness": 0.175,
+    "MRR": 1.0
+  },
+  {
+    "question": "What is the minimum age to be eligible for being elected to the State Duma?",
+    "reference": "A citizen who has attained the age of 21 years.",
+    "answer": "The Constitution states that a citizen must have attained the age of **21 years** to be eligible for election to the State Duma (Article 97).",
+    "contexts": [
+      "Article 97\n1. A citizen of the Russian Federation is deemed eligible for being elected to the State Duma, provided that such citizen has attained the age of 21 years, has the right to take part in election, permanently resides in the Russian Federation, does not have the citizenship of a foreign state or a residence permit or another document confirming the Russian Federation citizen's right to permanently reside on the territory of a foreign state",
+      "Article 96\n1. The State Duma shall be elected for a term of five years*(20).\n2. The rules for forming the Council of the Federation and the rules for electing deputies to the State Duma shall be introduced by federal laws.",
+      "Article 99\n1. The Federal Assembly shall work on a permanent basis.\n2. The State Duma shall be convened at its first sitting on the thirtieth day after the elections. The President of the Russian Federation may convene a sitting of the State Duma earlier than the mentioned time.\n3. The first session of the State Duma shall be opened by the oldest deputy.\n4. From the time the State Duma of a new convocation begins to work the mandate of the State Duma of the previous convocation shall expire.",
+      "Article 95*\n5. Citizens that have rendered a distinguished service to the country in the sphere of state and public activities may be appointed as representatives of the Russian Federation in the Federation Council executing the powers of senators the Russian Federation for life.\n6. Representatives of the Russian Federation in the Federation Council, except for the representatives of the Russian Federation who execute the powers of senators of the Russian Federation for life, shall be appointed for a six-year term.\n7. The State Duma shall consist of 450 deputies.",
+      "Article 97\n2. One and the same person shall not simultaneously be a senator of the Russian Federation and a deputy of the State Duma. A deputy of the State Duma shall not be a deputy of other representative bodies of state authority and local government bodies*.\n3. Deputies of the State Duma shall work on a permanent professional basis. Deputies of the State Duma may not be employed in state service, engage in other paid activities, except for teaching, scientific and other creative work."
+    ],
+    "articles": [
+      "97",
+      "96",
+      "99",
+      "95",
+      "97"
+    ],
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.951,
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "answer_correctness": 0.551,
+    "MRR": 1.0
+  },
+  {
+    "question": "What is the minimum age to be a senator of the Russian Federation?",
+    "reference": "A citizen that has attained the age of 30 years.",
+    "answer": "The Constitution sets the minimum age for a senator at **30 years** (Article 95).",
+    "contexts": [
+      "Article 95*\n4. Eligible for being a senator of the Russian Federation shall be a Russian Federation citizen that has attained the age of 30 years, permanently resides in the Russian Federation, does not have the citizenship of a foreign state or a residence permit or another document confirming the Russian Federation citizen's right to permanently reside on the territory of a foreign state",
+      "Article 81*\n2. Eligible for the office of President of the Russian Federation shall be a Russian Federation citizen who has attained the age of 35 years, has been permanently residing in the Russian Federation for at least 25 years, does not have and has not had earlier citizenship of a foreign state or a residence permit or another document confirming the Russian Federation citizen's right to permanently reside on the territory of a foreign state",
+      "Article 97\n1. A citizen of the Russian Federation is deemed eligible for being elected to the State Duma, provided that such citizen has attained the age of 21 years, has the right to take part in election, permanently resides in the Russian Federation, does not have the citizenship of a foreign state or a residence permit or another document confirming the Russian Federation citizen's right to permanently reside on the territory of a foreign state",
+      "Article 119*\nEligible for positions of judges shall be Russian Federation citizens who have attained the age of 25 years, have a higher legal education background and a record of work in a legal profession of at least five years, permanently reside in Russian Federation, do not have the citizenship f a foreign state or a residence permit or another document confirming the Russian Federation citizens' right to permanently reside on the territory of a foreign state",
+      "Article 110\n4. Eligible for the office of Chairman of the Government of the Russian Federation, Deputy Chairman of the Government of the Russian Federation, federal minister and another head of a federal executive body of authority shall be a Russian Federation citizen who has attained the age of 30 years, does not have the citizenship of a foreign state or a residence permit or another document confirming the Russian Federation citizen's right to permanently reside on the territory of a foreign state"
+    ],
+    "articles": [
+      "95",
+      "81",
+      "97",
+      "119",
+      "110"
+    ],
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.839,
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "answer_correctness": 0.761,
+    "MRR": 1.0
+  },
+  {
+    "question": "Does everyone have the right to life?",
+    "reference": "Yes, everyone shall have the right to life.",
+    "answer": "Yes. Article 20 states: “Everyone shall have the right to life.” (Article 20)",
+    "contexts": [
+      "Article 20\n1. Everyone shall have the right to life.\n2. Death penalty, until its complete abolition, may be envisaged by a federal law only as a penalty for especially grave crimes against life, and an accused person shall be granted the right to have the case considered by a jury.",
+      "Article 42\nEveryone shall have the right to a favourable environment, reliable information about its state and to restitution for damage inflicted on his health and property by ecological transgressions.",
+      "Article 40\n1. Everyone shall have the right to a home. No one may be arbitrarily deprived of his or her home.\n2. The bodies of state authority and local self-government shall encourage housing construction and create conditions for exercising the right to a home.\n3. Low-income people and other persons mentioned in the law and in need of a home shall receive it gratis or for reasonable payment from the state, municipal and other housing stocks according to the norms provided for in the law.",
+      "Article 23\n1. Everyone shall have the right to the inviolability of private life, personal and family secrets, the protection of one's honour and good name.\n2. Everyone shall have the right to privacy of correspondence, of telephone conversations, postal, telegraph and other messages. Limitations of this right shall be allowed only by court decision.",
+      "Article 22\n1. Everyone shall have the right to freedom and personal immunity.\n2. Arrest, detention and remanding in custody shall be allowed only by court decision. Without the court's decision a person may not be detained for a term of more than 48 hours."
+    ],
+    "articles": [
+      "20",
+      "42",
+      "40",
+      "23",
+      "22"
+    ],
+    "faithfulness": 0.667,
+    "answer_relevancy": 0.826,
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "answer_correctness": 0.807,
+    "MRR": 1.0
+  },
+  {
+    "question": "Does everyone have the right to education?",
+    "reference": "Yes, everyone shall have the right to education.",
+    "answer": "Yes. Article 43(1) states: “Everyone shall have the right to education.” (Article 43)",
+    "contexts": [
+      "Article 43\n1. Everyone shall have the right to education.\n2. Guarantees shall be provided for general access to and free pre-school, secondary and higher vocational education in state or municipal educational establishments and at enterprises.\n3. Everyone shall have the right to receive on a competitive basis a free higher education in a state or municipal educational establishment and at an enterprise.\n4. The basic general education shall be free of charge. Parents or those acting as such shall enable their children to receive a basic general education.",
+      "Article 26\n1. Everyone shall have the right to determine and indicate his nationality. No one may be forced to determine and indicate his or her nationality.\n2. Everyone shall have the right to use his or her native language, to a free choice of the language of communication, upbringing, education and creative work.",
+      "Article 40\n1. Everyone shall have the right to a home. No one may be arbitrarily deprived of his or her home.\n2. The bodies of state authority and local self-government shall encourage housing construction and create conditions for exercising the right to a home.\n3. Low-income people and other persons mentioned in the law and in need of a home shall receive it gratis or for reasonable payment from the state, municipal and other housing stocks according to the norms provided for in the law.",
+      "Article 42\nEveryone shall have the right to a favourable environment, reliable information about its state and to restitution for damage inflicted on his health and property by ecological transgressions.",
+      "Article 44\n1. Everyone shall be guaranteed the freedom of literary, artistic, scientific, technical and other types of creative activity, and teaching. Intellectual property shall be protected by law.\n2. Everyone shall have the right to participate in cultural life and use cultural establishments and to access to items of cultural value.\n3. Everyone shall be obliged to care for the preservation of cultural and historical heritage and protect monuments of history and culture."
+    ],
+    "articles": [
+      "43",
+      "26",
+      "40",
+      "42",
+      "44"
+    ],
+    "faithfulness": 0.333,
+    "answer_relevancy": 0.838,
+    "context_precision": 0.867,
+    "context_recall": 1.0,
+    "answer_correctness": 0.512,
+    "MRR": 1.0
+  },
+  {
+    "question": "What is the minimum age for a citizen to exercise rights and duties in full?",
+    "reference": "A citizen of the Russian Federation may exercise his or her rights and duties in full from the age of 18.",
+    "answer": "A citizen may exercise his or her rights and duties in full from the age of **18** years (Article 60).",
+    "contexts": [
+      "Article 60\nA citizen of the Russian Federation may exercise his or her rights and duties in full from the age of 18.",
+      "Article 38\n1. Maternity and childhood, and the family shall be protected by the State.\n2. Care for children and their upbringing shall be equally the right and obligation of parents.\n3. Able-bodied children over 18 years of age shall take care of disabled parents.",
+      "Article 97\n1. A citizen of the Russian Federation is deemed eligible for being elected to the State Duma, provided that such citizen has attained the age of 21 years, has the right to take part in election, permanently resides in the Russian Federation, does not have the citizenship of a foreign state or a residence permit or another document confirming the Russian Federation citizen's right to permanently reside on the territory of a foreign state",
+      "Article 78\n5. The office of the head of a federal state body may be held by a Russian Federation citizen who has attained the age of 30 years, does not have citizenship of a foreign state or a residence permit or another document confirming the Russian Federation citizen's right to permanently reside on the territory of a foreign state. In the procedure provided for in a federal law it is prohibited for the head of a federal state body to open and have accounts (deposits), keep money in cash and valuables in foreign banks located outside the territory of the Russian Federation*.",
+      "Article 110\n4. Eligible for the office of Chairman of the Government of the Russian Federation, Deputy Chairman of the Government of the Russian Federation, federal minister and another head of a federal executive body of authority shall be a Russian Federation citizen who has attained the age of 30 years, does not have the citizenship of a foreign state or a residence permit or another document confirming the Russian Federation citizen's right to permanently reside on the territory of a foreign state"
+    ],
+    "articles": [
+      "60",
+      "38",
+      "97",
+      "78",
+      "110"
+    ],
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.807,
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "answer_correctness": 0.707,
+    "MRR": 1.0
+  },
+  {
+    "question": "Is censorship banned?",
+    "reference": "Yes, censorship shall be banned.",
+    "answer": "Yes. The Constitution states that “Censorship shall be banned” (Article 29, point 5).",
+    "contexts": [
+      "Article 29\n5. The freedom of mass communication shall be guaranteed. Censorship shall be banned.",
+      "Article 29\n1. Everyone shall be guaranteed the freedom of ideas and speech.\n2. Propaganda or agitation instigating social, racial, national or religious hatred and strife shall not be allowed. The propaganda of social, racial, national, religious or linguistic supremacy shall be banned.\n3. No one may be forced to express his views and convictions or to reject them.\n4. Everyone shall have the right to freely look for, receive, transmit, produce and distribute information by any legal means. The list of data comprising state secrets shall be determined by a federal law.",
+      "Article 22\n1. Everyone shall have the right to freedom and personal immunity.\n2. Arrest, detention and remanding in custody shall be allowed only by court decision. Without the court's decision a person may not be detained for a term of more than 48 hours.",
+      "Article 34\n1. Everyone shall have the right to free use of his abilities and property for entrepreneurial and economic activities not prohibited by law.\n2. Economic activity aimed at monopolisation and unfair competition shall not be allowed.",
+      "Article 37\n1. Labour is free. Everyone shall have the right to freely use his labour capabilities, to choose the type of activity and profession.\n2. Forced labour shall be prohibited.\n3. Everyone shall have the right to labour conditions meeting the safety and hygiene requirements, to labour remuneration without any discrimination whatsoever and to wages and salaries not lower than the minimum provided for in federal law, as well as the right to protection against unemployment."
+    ],
+    "articles": [
+      "29",
+      "29",
+      "22",
+      "34",
+      "37"
+    ],
+    "faithfulness": 0.667,
+    "answer_relevancy": 0.887,
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "answer_correctness": 0.496,
+    "MRR": 1.0
+  },
+  {
+    "question": "I was arrested. How long can I be detained without a court decision?",
+    "reference": "A person may not be detained for a term of more than 48 hours without the court's decision.",
+    "answer": "According to Article 22 of the Constitution, arrest, detention and remanding in custody may be carried out only by a court decision; without such a decision a person may be detained for no more than **48 hours**. (Article 22)",
+    "contexts": [
+      "Article 22\n1. Everyone shall have the right to freedom and personal immunity.\n2. Arrest, detention and remanding in custody shall be allowed only by court decision. Without the court's decision a person may not be detained for a term of more than 48 hours.",
+      "Concluding and Transitional Provisions\nUntil the criminal procedure legislation of the Russian Federation is brought into conformity with the provisions of this Constitution, the previous rules for arrest, detention and holding in custody of people suspected of committing crimes shall be preserved.\n7. The Council of the Federation of the first convocation and the State Duma of the first convocation shall be elected for a period of two years.",
+      "Article 121\n1. Judges shall be deemed irremovable.\n2. The powers of a judge may be ceased or suspended only on the grounds and according to the rules fixed by the federal law.",
+      "Article 49\n1. Everyone accused of committing a crime shall be considered innocent until his guilt is proved according to the rules fixed by the federal law and confirmed by the sentence of a court which has come into legal force.\n2. The accused shall not be obliged to prove his innocence.\n3. Unresolvable doubts about the guilt of a person shall be interpreted in favour of the accused.",
+      "Article 48\n1. Everyone shall be guaranteed the right to qualified legal assistance. In cases envisaged by law the legal assistance shall be free.\n2. Any person detained, taken into custody or accused of committing a crime shall have the right to receive the assistance of a lawyer (counsel for the defence) from the moment of detention, confinement in custody or facing charges accordingly."
+    ],
+    "articles": [
+      "22",
+      null,
+      "121",
+      "49",
+      "48"
+    ],
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.818,
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "answer_correctness": 0.701,
+    "MRR": 1.0
+  },
+  {
+    "question": "Can the police enter my home without my consent?",
+    "reference": "No. No one shall have the right to enter a home against the will of those living there, except for the cases provided for by a federal law or by court decision.",
+    "answer": "No. According to Article 25, “The home shall be inviolable. No one shall have the right to enter a home against the will of those living there, except for the cases provided for by a federal law or by court decision.” Thus the police may not enter your home without your consent unless a federal law or a court decision specifically authorises it. (Article 25)",
+    "contexts": [
+      "Article 25\nThe home shall be inviolable. No one shall have the right to enter a home against the will of those living there, except for the cases provided for by a federal law or by court decision.",
+      "Article 24\n1. The collection, keeping, use and dissemination of information about the private life of a person shall not be allowed without his or her consent.\n2. The bodies of state authority and local self-government, their officials shall ensure for everyone the possibility of acquainting themselves with the documents and materials directly affecting his or her rights and freedoms, unless otherwise provided for by law.",
+      "Article 22\n1. Everyone shall have the right to freedom and personal immunity.\n2. Arrest, detention and remanding in custody shall be allowed only by court decision. Without the court's decision a person may not be detained for a term of more than 48 hours.",
+      "Article 35\n1. The right of private property shall be protected by law.\n2. Everyone shall have the right to have property, possess, use and dispose of it both personally and jointly with other people.\n3. No one may be deprived of property otherwise than by a court decision. Forced confiscation of property for state needs may be carried out only with the condition that preliminary and complete compensation.\n4. The right of inheritance shall be guaranteed.",
+      "Article 29\n1. Everyone shall be guaranteed the freedom of ideas and speech.\n2. Propaganda or agitation instigating social, racial, national or religious hatred and strife shall not be allowed. The propaganda of social, racial, national, religious or linguistic supremacy shall be banned.\n3. No one may be forced to express his views and convictions or to reject them.\n4. Everyone shall have the right to freely look for, receive, transmit, produce and distribute information by any legal means. The list of data comprising state secrets shall be determined by a federal law."
+    ],
+    "articles": [
+      "25",
+      "24",
+      "22",
+      "35",
+      "29"
+    ],
+    "faithfulness": 0.375,
+    "answer_relevancy": 1.0,
+    "context_precision": 0.806,
+    "context_recall": 0.5,
+    "answer_correctness": 0.895,
+    "MRR": 1.0
+  },
+  {
+    "question": "Do I have the right to a lawyer if I am detained?",
+    "reference": "Yes. Any person detained, taken into custody or accused of committing a crime shall have the right to receive the assistance of a lawyer from the moment of detention.",
+    "answer": "Yes. According to Article 48(2) of the Constitution, any person who is detained, taken into custody or accused of a crime has the right to receive a lawyer’s assistance from the moment of detention. (Article 48)",
+    "contexts": [
+      "Article 48\n1. Everyone shall be guaranteed the right to qualified legal assistance. In cases envisaged by law the legal assistance shall be free.\n2. Any person detained, taken into custody or accused of committing a crime shall have the right to receive the assistance of a lawyer (counsel for the defence) from the moment of detention, confinement in custody or facing charges accordingly.",
+      "Article 22\n1. Everyone shall have the right to freedom and personal immunity.\n2. Arrest, detention and remanding in custody shall be allowed only by court decision. Without the court's decision a person may not be detained for a term of more than 48 hours.",
+      "Article 98\n1. During their entire term of powers the senators of the Russian Federation and the deputies of the State Duma shall enjoy immunity. They shall not be detained, arrested, searched except for the cases of apprehension in flagrant delict, and also subjected to personal examination, except for case when a federal law provides for this for the purposes of ensuring the security of other people*.\n2. The issue of deprivation of immunity shall be considered upon the proposal of the Procurator-General of the Russian Federation to the corresponding chamber of the Federal Assembly.",
+      "Article 35\n1. The right of private property shall be protected by law.\n2. Everyone shall have the right to have property, possess, use and dispose of it both personally and jointly with other people.\n3. No one may be deprived of property otherwise than by a court decision. Forced confiscation of property for state needs may be carried out only with the condition that preliminary and complete compensation.\n4. The right of inheritance shall be guaranteed.",
+      "Article 47\n1. No one may be deprived of the right to the consideration of his or her case in that court and by that judge in whose cognizance the given case is according to law.\n2. A person accused of committing a crime shall have the right to the examination of his case by a jury court in cases envisaged by federal law."
+    ],
+    "articles": [
+      "48",
+      "22",
+      "98",
+      "35",
+      "47"
+    ],
+    "faithfulness": 0.5,
+    "answer_relevancy": 0.862,
+    "context_precision": 1.0,
+    "context_recall": 0.5,
+    "answer_correctness": 0.983,
+    "MRR": 1.0
+  },
+  {
+    "question": "Am I obliged to testify against myself?",
+    "reference": "No. No one shall be obliged to give evidence incriminating themselves.",
+    "answer": "No. The Constitution states that “No one shall be obliged to give evidence incriminating themselves…” (Article 51).",
+    "contexts": [
+      "Article 51\n1. No one shall be obliged to give evidence incriminating themselves, a husband or wife or close relatives the range of whom is determined by the federal law.\n2. The federal law may envisage other cases of absolution from the obligation to testify.",
+      "Article 49\n1. Everyone accused of committing a crime shall be considered innocent until his guilt is proved according to the rules fixed by the federal law and confirmed by the sentence of a court which has come into legal force.\n2. The accused shall not be obliged to prove his innocence.\n3. Unresolvable doubts about the guilt of a person shall be interpreted in favour of the accused.",
+      "Article 123\n1. Examination of cases in all courts shall be open. Examinations in camera shall be allowed only in the cases envisaged by the federal law.\n2. Trial in absentia in criminal courts shall not be allowed except in cases fixed by the federal law.\n3. Judicial proceedings shall be held on the basis of confrontation and equality of the parties.\n4. In cases fixed by the federal law justice shall be administered by a jury court.",
+      "Article 22\n1. Everyone shall have the right to freedom and personal immunity.\n2. Arrest, detention and remanding in custody shall be allowed only by court decision. Without the court's decision a person may not be detained for a term of more than 48 hours.",
+      "Article 120\n1. Judges shall be independent and submit only to the Constitution and federal law.\n2. If after considering a case the court of law decides that an act of a state or other body contradicts the law it shall pass an appropriate decision according to the law."
+    ],
+    "articles": [
+      "51",
+      "49",
+      "123",
+      "22",
+      "120"
+    ],
+    "faithfulness": 0.667,
+    "answer_relevancy": 0.747,
+    "context_precision": 1.0,
+    "context_recall": 0.5,
+    "answer_correctness": 0.81,
+    "MRR": 1.0
+  },
+  {
+    "question": "Can my phone calls be intercepted without my knowledge?",
+    "reference": "Limitations of the privacy of telephone conversations shall be allowed only by court decision.",
+    "answer": "According to Article 23 of the Constitution, “Everyone shall have the right to privacy of correspondence, of telephone conversations, … . Limitations of this right shall be allowed only by court decision.” Therefore, phone calls may be intercepted only if a court has authorized a limitation of that right. (Article 23)",
+    "contexts": [
+      "Article 23\n1. Everyone shall have the right to the inviolability of private life, personal and family secrets, the protection of one's honour and good name.\n2. Everyone shall have the right to privacy of correspondence, of telephone conversations, postal, telegraph and other messages. Limitations of this right shall be allowed only by court decision.",
+      "Article 24\n1. The collection, keeping, use and dissemination of information about the private life of a person shall not be allowed without his or her consent.\n2. The bodies of state authority and local self-government, their officials shall ensure for everyone the possibility of acquainting themselves with the documents and materials directly affecting his or her rights and freedoms, unless otherwise provided for by law.",
+      "Article 29\n1. Everyone shall be guaranteed the freedom of ideas and speech.\n2. Propaganda or agitation instigating social, racial, national or religious hatred and strife shall not be allowed. The propaganda of social, racial, national, religious or linguistic supremacy shall be banned.\n3. No one may be forced to express his views and convictions or to reject them.\n4. Everyone shall have the right to freely look for, receive, transmit, produce and distribute information by any legal means. The list of data comprising state secrets shall be determined by a federal law.",
+      "Article 29\n5. The freedom of mass communication shall be guaranteed. Censorship shall be banned.",
+      "Article 22\n1. Everyone shall have the right to freedom and personal immunity.\n2. Arrest, detention and remanding in custody shall be allowed only by court decision. Without the court's decision a person may not be detained for a term of more than 48 hours."
+    ],
+    "articles": [
+      "23",
+      "24",
+      "29",
+      "29",
+      "22"
+    ],
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.713,
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "answer_correctness": 0.789,
+    "MRR": 1.0
+  },
+  {
+    "question": "What rights do I have if I am accused of a crime?",
+    "reference": "Everyone accused of committing a crime shall be considered innocent until his guilt is proved according to the rules fixed by the federal law and confirmed by the sentence of a court.",
+    "answer": "If you are accused of a crime you have the following constitutional rights:\n\n* **Right to legal assistance** – you are guaranteed qualified legal help, and in cases provided for by law this assistance is free. From the moment you are detained, placed in custody or charged, you may receive a lawyer (counsel for the defence) (Article 48).\n\n* **Presumption of innocence** – you are considered innocent until a court, according to federal law, proves your guilt by a final judgment. You are not required to prove your own innocence, and any reasonable doubt must be resolved in your favour (Article 49).\n\n* **Right to a proper court** – you may not be deprived of the right to have your case heard by the court and judge that have jurisdiction over it. In cases defined by federal law you also have the right to a jury trial (Article 47).\n\n* **Protection against double jeopardy** – you cannot be convicted twice for the same offence (Article 50 (1)).\n\n* **Right to appeal** – you may appeal the judgment to a higher court according to federal law, and you may request a pardon or mitigation of punishment (Article 50 (3)).\n\n* **Protection against unlawful detention** – arrest, detention and remand may be ordered only by a court decision, and without such a decision you cannot be held for more than 48 hours (Article 22).",
+    "contexts": [
+      "Article 48\n1. Everyone shall be guaranteed the right to qualified legal assistance. In cases envisaged by law the legal assistance shall be free.\n2. Any person detained, taken into custody or accused of committing a crime shall have the right to receive the assistance of a lawyer (counsel for the defence) from the moment of detention, confinement in custody or facing charges accordingly.",
+      "Article 49\n1. Everyone accused of committing a crime shall be considered innocent until his guilt is proved according to the rules fixed by the federal law and confirmed by the sentence of a court which has come into legal force.\n2. The accused shall not be obliged to prove his innocence.\n3. Unresolvable doubts about the guilt of a person shall be interpreted in favour of the accused.",
+      "Article 47\n1. No one may be deprived of the right to the consideration of his or her case in that court and by that judge in whose cognizance the given case is according to law.\n2. A person accused of committing a crime shall have the right to the examination of his case by a jury court in cases envisaged by federal law.",
+      "Article 22\n1. Everyone shall have the right to freedom and personal immunity.\n2. Arrest, detention and remanding in custody shall be allowed only by court decision. Without the court's decision a person may not be detained for a term of more than 48 hours.",
+      "Article 50\n1. No one may be convicted twice for one and the same crime.\n2. In administering justice it shall not be allowed to use evidence received by violating the federal law.\n3. Everyone convicted for a crime shall have the right to appeal against the judgement of a superior court according to the rules envisaged by the federal law, as well as to ask for pardon or mitigation of punishment."
+    ],
+    "articles": [
+      "48",
+      "49",
+      "47",
+      "22",
+      "50"
+    ],
+    "faithfulness": 0.857,
+    "answer_relevancy": 0.897,
+    "context_precision": 0.5,
+    "context_recall": 1.0,
+    "answer_correctness": 0.267,
+    "MRR": 0.5
+  },
+  {
+    "question": "Can I be convicted twice for the same crime?",
+    "reference": "No. No one may be convicted twice for one and the same crime.",
+    "answer": "No. The Constitution states that “No one may be convicted twice for one and the same crime.” (Article 50)",
+    "contexts": [
+      "Article 50\n1. No one may be convicted twice for one and the same crime.\n2. In administering justice it shall not be allowed to use evidence received by violating the federal law.\n3. Everyone convicted for a crime shall have the right to appeal against the judgement of a superior court according to the rules envisaged by the federal law, as well as to ask for pardon or mitigation of punishment.",
+      "Article 49\n1. Everyone accused of committing a crime shall be considered innocent until his guilt is proved according to the rules fixed by the federal law and confirmed by the sentence of a court which has come into legal force.\n2. The accused shall not be obliged to prove his innocence.\n3. Unresolvable doubts about the guilt of a person shall be interpreted in favour of the accused.",
+      "Article 20\n1. Everyone shall have the right to life.\n2. Death penalty, until its complete abolition, may be envisaged by a federal law only as a penalty for especially grave crimes against life, and an accused person shall be granted the right to have the case considered by a jury.",
+      "Article 22\n1. Everyone shall have the right to freedom and personal immunity.\n2. Arrest, detention and remanding in custody shall be allowed only by court decision. Without the court's decision a person may not be detained for a term of more than 48 hours.",
+      "Concluding and Transitional Provisions\nUntil the criminal procedure legislation of the Russian Federation is brought into conformity with the provisions of this Constitution, the previous rules for arrest, detention and holding in custody of people suspected of committing crimes shall be preserved.\n7. The Council of the Federation of the first convocation and the State Duma of the first convocation shall be elected for a period of two years."
+    ],
+    "articles": [
+      "50",
+      "49",
+      "20",
+      "22",
+      null
+    ],
+    "faithfulness": 0.667,
+    "answer_relevancy": 0.923,
+    "context_precision": 1.0,
+    "context_recall": 0.5,
+    "answer_correctness": 0.515,
+    "MRR": 1.0
+  },
+  {
+    "question": "Do I have the right to free medical care?",
+    "reference": "Yes. Medical aid in state and municipal health establishments shall be rendered to individuals gratis.",
+    "answer": "Yes. According to the Constitution, “Everyone shall have the right to health protection and medical aid. Medical aid in state and municipal health establishments shall be rendered to individuals **gratis**…” (Article 41).",
+    "contexts": [
+      "Article 41\n1. Everyone shall have the right to health protection and medical aid. Medical aid in state and municipal health establishments shall be rendered to individuals gratis, at the expense of the corresponding budget, insurance contributions and other proceeds.",
+      "Article 43\n1. Everyone shall have the right to education.\n2. Guarantees shall be provided for general access to and free pre-school, secondary and higher vocational education in state or municipal educational establishments and at enterprises.\n3. Everyone shall have the right to receive on a competitive basis a free higher education in a state or municipal educational establishment and at an enterprise.\n4. The basic general education shall be free of charge. Parents or those acting as such shall enable their children to receive a basic general education.",
+      "Article 72\ng) coordination of public health issues, including arrangements for provision of affordable and high-quality medical care, safeguarding and strengthening public health, creating conditions for a healthy lifestyle, shaping citizens' responsible attitudes in respect of their health; social protection including welfare*;\ng.1) protection of the family, maternity, paternity and childhood; protection of marriage as a union of a man and a woman; creation of conditions for adequate family upbringing of children, and also for adult children to execute the duty to care for their parents*;",
+      "Article 37\n1. Labour is free. Everyone shall have the right to freely use his labour capabilities, to choose the type of activity and profession.\n2. Forced labour shall be prohibited.\n3. Everyone shall have the right to labour conditions meeting the safety and hygiene requirements, to labour remuneration without any discrimination whatsoever and to wages and salaries not lower than the minimum provided for in federal law, as well as the right to protection against unemployment.",
+      "Article 48\n1. Everyone shall be guaranteed the right to qualified legal assistance. In cases envisaged by law the legal assistance shall be free.\n2. Any person detained, taken into custody or accused of committing a crime shall have the right to receive the assistance of a lawyer (counsel for the defence) from the moment of detention, confinement in custody or facing charges accordingly."
+    ],
+    "articles": [
+      "41",
+      "43",
+      "72",
+      "37",
+      "48"
+    ],
+    "faithfulness": 0.75,
+    "answer_relevancy": 0.818,
+    "context_precision": 1.0,
+    "context_recall": 0.5,
+    "answer_correctness": 0.717,
+    "MRR": 1.0
+  },
+  {
+    "question": "Do I have the right to free education?",
+    "reference": "Yes. Guarantees shall be provided for general access to and free pre-school, secondary and higher vocational education in state or municipal educational establishments.",
+    "answer": "Yes. According to Article 43 of the Constitution, “Everyone shall have the right to education,” and “The basic general education shall be free of charge” (Article 43).",
+    "contexts": [
+      "Article 43\n1. Everyone shall have the right to education.\n2. Guarantees shall be provided for general access to and free pre-school, secondary and higher vocational education in state or municipal educational establishments and at enterprises.\n3. Everyone shall have the right to receive on a competitive basis a free higher education in a state or municipal educational establishment and at an enterprise.\n4. The basic general education shall be free of charge. Parents or those acting as such shall enable their children to receive a basic general education.",
+      "Article 37\n1. Labour is free. Everyone shall have the right to freely use his labour capabilities, to choose the type of activity and profession.\n2. Forced labour shall be prohibited.\n3. Everyone shall have the right to labour conditions meeting the safety and hygiene requirements, to labour remuneration without any discrimination whatsoever and to wages and salaries not lower than the minimum provided for in federal law, as well as the right to protection against unemployment.",
+      "Article 44\n1. Everyone shall be guaranteed the freedom of literary, artistic, scientific, technical and other types of creative activity, and teaching. Intellectual property shall be protected by law.\n2. Everyone shall have the right to participate in cultural life and use cultural establishments and to access to items of cultural value.\n3. Everyone shall be obliged to care for the preservation of cultural and historical heritage and protect monuments of history and culture.",
+      "Article 26\n1. Everyone shall have the right to determine and indicate his nationality. No one may be forced to determine and indicate his or her nationality.\n2. Everyone shall have the right to use his or her native language, to a free choice of the language of communication, upbringing, education and creative work.",
+      "Article 29\n1. Everyone shall be guaranteed the freedom of ideas and speech.\n2. Propaganda or agitation instigating social, racial, national or religious hatred and strife shall not be allowed. The propaganda of social, racial, national, religious or linguistic supremacy shall be banned.\n3. No one may be forced to express his views and convictions or to reject them.\n4. Everyone shall have the right to freely look for, receive, transmit, produce and distribute information by any legal means. The list of data comprising state secrets shall be determined by a federal law."
+    ],
+    "articles": [
+      "43",
+      "37",
+      "44",
+      "26",
+      "29"
+    ],
+    "faithfulness": 0.667,
+    "answer_relevancy": 0.744,
+    "context_precision": 1.0,
+    "context_recall": 0.5,
+    "answer_correctness": 0.401,
+    "MRR": 1.0
+  },
+  {
+    "question": "Can I be forced to work?",
+    "reference": "No. Forced labour shall be prohibited.",
+    "answer": "No. The Constitution expressly prohibits forced labour. (Article 37)",
+    "contexts": [
+      "Article 37\n1. Labour is free. Everyone shall have the right to freely use his labour capabilities, to choose the type of activity and profession.\n2. Forced labour shall be prohibited.\n3. Everyone shall have the right to labour conditions meeting the safety and hygiene requirements, to labour remuneration without any discrimination whatsoever and to wages and salaries not lower than the minimum provided for in federal law, as well as the right to protection against unemployment.",
+      "Article 37\n4. Recognition shall be given to the right to individual and collective labour disputes with the use of methods for their resolution provided for in federal laws, including the right to strike.\n5. Everyone shall have the right to rest and leisure. Those working under labour contracts shall be guaranteed a fixed duration of working time, days off and holidays, and annual paid leave provided for in federal laws.",
+      "Article 57\nEveryone shall be obliged to pay the legally established taxes and dues. Laws introducing new taxes or deteriorating the position of taxpayers may not have retroactive effect.",
+      "Article 30\n1. Everyone shall have the right to association, including the right to create trade unions for the protection of his or her interests. The freedom of activity of public association shall be guaranteed.\n2. No one may be compelled to join any association and remain in it.",
+      "Article 22\n1. Everyone shall have the right to freedom and personal immunity.\n2. Arrest, detention and remanding in custody shall be allowed only by court decision. Without the court's decision a person may not be detained for a term of more than 48 hours."
+    ],
+    "articles": [
+      "37",
+      "37",
+      "57",
+      "30",
+      "22"
+    ],
+    "faithfulness": 0.667,
+    "answer_relevancy": 0.784,
+    "context_precision": 1.0,
+    "context_recall": 0.5,
+    "answer_correctness": 0.952,
+    "MRR": 1.0
+  },
+  {
+    "question": "What is the minimum wage I can receive?",
+    "reference": "Wages and salaries shall not be lower than the minimum provided for in federal law.",
+    "answer": "The Constitution does not state a specific amount. It provides that:\n\n- Everyone has the right to “wages and salaries not lower than the minimum provided for in federal law” (Article 37, 3).  \n- The state must guarantee “a minimum rate of remuneration for labour not below the minimum subsistence level of the able‑bodied population for the Russian Federation as a whole” (Article 75*, 5).\n\nTherefore, the exact minimum wage is determined by federal law, not by the Constitution itself.",
+    "contexts": [
+      "Article 37\n1. Labour is free. Everyone shall have the right to freely use his labour capabilities, to choose the type of activity and profession.\n2. Forced labour shall be prohibited.\n3. Everyone shall have the right to labour conditions meeting the safety and hygiene requirements, to labour remuneration without any discrimination whatsoever and to wages and salaries not lower than the minimum provided for in federal law, as well as the right to protection against unemployment.",
+      "Article 75*\n4. State loans shall be issued in the procedure defined by a federal law and be floated on a voluntary basis.\n5. The Russian Federation shall respects the work of citizens and make sure their rights are protected. The state guarantee a minimum rate of remuneration for labour not below the minimum subsistence level of the able-bodied population for the Russian Federation as a whole.",
+      "Article 43\n1. Everyone shall have the right to education.\n2. Guarantees shall be provided for general access to and free pre-school, secondary and higher vocational education in state or municipal educational establishments and at enterprises.\n3. Everyone shall have the right to receive on a competitive basis a free higher education in a state or municipal educational establishment and at an enterprise.\n4. The basic general education shall be free of charge. Parents or those acting as such shall enable their children to receive a basic general education.",
+      "Article 37\n4. Recognition shall be given to the right to individual and collective labour disputes with the use of methods for their resolution provided for in federal laws, including the right to strike.\n5. Everyone shall have the right to rest and leisure. Those working under labour contracts shall be guaranteed a fixed duration of working time, days off and holidays, and annual paid leave provided for in federal laws.",
+      "Article 71\ng) establishment of the legal basis for a single market; financial, currency, credit, and customs regulation, money issue, the principles of pricing policy; federal economic services, including federal banks;\nh) federal budget, federal taxes and dues, federal regional development funds;\ni) federal energy systems, nuclear power-engineering, fissionable materials; federal transport, railways, information, information technologies and communications; space activities*;"
+    ],
+    "articles": [
+      "37",
+      "75",
+      "43",
+      "37",
+      "71"
+    ],
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.686,
+    "context_precision": 1.0,
+    "context_recall": 1.0,
+    "answer_correctness": 0.552,
+    "MRR": 1.0
+  },
+  {
+    "question": "Do I have the right to strike?",
+    "reference": "Yes. Recognition shall be given to the right to individual and collective labour disputes, including the right to strike.",
+    "answer": "Yes. Article 37, paragraph 4 of the Constitution states that “recognition shall be given to the right to individual and collective labour disputes … including the right to strike.” (Article 37)",
+    "contexts": [
+      "Article 37\n4. Recognition shall be given to the right to individual and collective labour disputes with the use of methods for their resolution provided for in federal laws, including the right to strike.\n5. Everyone shall have the right to rest and leisure. Those working under labour contracts shall be guaranteed a fixed duration of working time, days off and holidays, and annual paid leave provided for in federal laws.",
+      "Article 37\n1. Labour is free. Everyone shall have the right to freely use his labour capabilities, to choose the type of activity and profession.\n2. Forced labour shall be prohibited.\n3. Everyone shall have the right to labour conditions meeting the safety and hygiene requirements, to labour remuneration without any discrimination whatsoever and to wages and salaries not lower than the minimum provided for in federal law, as well as the right to protection against unemployment.",
+      "Article 30\n1. Everyone shall have the right to association, including the right to create trade unions for the protection of his or her interests. The freedom of activity of public association shall be guaranteed.\n2. No one may be compelled to join any association and remain in it.",
+      "Article 22\n1. Everyone shall have the right to freedom and personal immunity.\n2. Arrest, detention and remanding in custody shall be allowed only by court decision. Without the court's decision a person may not be detained for a term of more than 48 hours.",
+      "Article 35\n1. The right of private property shall be protected by law.\n2. Everyone shall have the right to have property, possess, use and dispose of it both personally and jointly with other people.\n3. No one may be deprived of property otherwise than by a court decision. Forced confiscation of property for state needs may be carried out only with the condition that preliminary and complete compensation.\n4. The right of inheritance shall be guaranteed."
+    ],
+    "articles": [
+      "37",
+      "37",
+      "30",
+      "22",
+      "35"
+    ],
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.855,
+    "context_precision": 1.0,
+    "context_recall": 0.5,
+    "answer_correctness": 0.785,
+    "MRR": 1.0
+  },
+  {
+    "question": "Can I be deprived of my property without a court decision?",
+    "reference": "No. No one may be deprived of property otherwise than by a court decision.",
+    "answer": "No. According to Article 35(3) of the Constitution, “No one may be deprived of property otherwise than by a court decision.” (Article 35)",
+    "contexts": [
+      "Article 35\n1. The right of private property shall be protected by law.\n2. Everyone shall have the right to have property, possess, use and dispose of it both personally and jointly with other people.\n3. No one may be deprived of property otherwise than by a court decision. Forced confiscation of property for state needs may be carried out only with the condition that preliminary and complete compensation.\n4. The right of inheritance shall be guaranteed.",
+      "Article 22\n1. Everyone shall have the right to freedom and personal immunity.\n2. Arrest, detention and remanding in custody shall be allowed only by court decision. Without the court's decision a person may not be detained for a term of more than 48 hours.",
+      "Article 47\n1. No one may be deprived of the right to the consideration of his or her case in that court and by that judge in whose cognizance the given case is according to law.\n2. A person accused of committing a crime shall have the right to the examination of his case by a jury court in cases envisaged by federal law.",
+      "Article 25\nThe home shall be inviolable. No one shall have the right to enter a home against the will of those living there, except for the cases provided for by a federal law or by court decision.",
+      "Article 50\n1. No one may be convicted twice for one and the same crime.\n2. In administering justice it shall not be allowed to use evidence received by violating the federal law.\n3. Everyone convicted for a crime shall have the right to appeal against the judgement of a superior court according to the rules envisaged by the federal law, as well as to ask for pardon or mitigation of punishment."
+    ],
+    "articles": [
+      "35",
+      "22",
+      "47",
+      "25",
+      "50"
+    ],
+    "faithfulness": 0.5,
+    "answer_relevancy": 0.927,
+    "context_precision": 0.75,
+    "context_recall": 0.5,
+    "answer_correctness": 0.967,
+    "MRR": 1.0
+  },
+  {
+    "question": "Do I have the right to housing?",
+    "reference": "Yes. Everyone shall have the right to a home. No one may be arbitrarily deprived of his or her home.",
+    "answer": "Yes. The Constitution states that “Everyone shall have the right to a home” (Article 40, paragraph 1). Additionally, the home is protected as inviolable (Article 25).",
+    "contexts": [
+      "Article 40\n1. Everyone shall have the right to a home. No one may be arbitrarily deprived of his or her home.\n2. The bodies of state authority and local self-government shall encourage housing construction and create conditions for exercising the right to a home.\n3. Low-income people and other persons mentioned in the law and in need of a home shall receive it gratis or for reasonable payment from the state, municipal and other housing stocks according to the norms provided for in the law.",
+      "Article 36\n1. Citizens and their associations shall have the right to possess land as private property.\n2. Possession, utilization and disposal of land and other natural resources shall be exercised by the owners freely, if it is not detrimental to the environment and does not violate the rights and lawful interests of other people.\n3. The terms and rules for the use of land shall be provided for in a federal law.",
+      "Article 35\n1. The right of private property shall be protected by law.\n2. Everyone shall have the right to have property, possess, use and dispose of it both personally and jointly with other people.\n3. No one may be deprived of property otherwise than by a court decision. Forced confiscation of property for state needs may be carried out only with the condition that preliminary and complete compensation.\n4. The right of inheritance shall be guaranteed.",
+      "Article 43\n1. Everyone shall have the right to education.\n2. Guarantees shall be provided for general access to and free pre-school, secondary and higher vocational education in state or municipal educational establishments and at enterprises.\n3. Everyone shall have the right to receive on a competitive basis a free higher education in a state or municipal educational establishment and at an enterprise.\n4. The basic general education shall be free of charge. Parents or those acting as such shall enable their children to receive a basic general education.",
+      "Article 25\nThe home shall be inviolable. No one shall have the right to enter a home against the will of those living there, except for the cases provided for by a federal law or by court decision."
+    ],
+    "articles": [
+      "40",
+      "36",
+      "35",
+      "43",
+      "25"
+    ],
+    "faithfulness": 0.667,
+    "answer_relevancy": 0.782,
+    "context_precision": 0.7,
+    "context_recall": 0.667,
+    "answer_correctness": 0.961,
+    "MRR": 1.0
+  },
+  {
+    "question": "Can I leave Russia freely?",
+    "reference": "Yes. Everyone may freely leave the Russian Federation. Citizens of the Russian Federation shall have the right to freely return to the Russian Federation.",
+    "answer": "Yes. According to Article 27 of the Constitution, “Everyone may freely leave the Russian Federation.” (Article 27)",
+    "contexts": [
+      "Article 27\n1. Everyone who legally stays in the territory of the Russian Federation shall have the right to free travel, choice of place of stay or residence.\n2. Everyone may freely leave the Russian Federation. Citizens of the Russian Federation shall have the right to freely return to the Russian Federation.",
+      "Article 63\n2. In the Russian Federation it shall not be allowed to extradite to other States those people who are persecuted for political convictions, as well as for actions (or inaction) not recognised as a crime in the Russian Federation. The extradition of people accused of a crime, and also the handing over of convicted persons to serve sentences in other States shall be carried out on the basis of the federal law or the international agreement of the Russian Federation.",
+      "Article 110\n. In the procedure provided for in a federal law the Chairman of the Government of the Russian Federation, Deputy Chairmen of the Government of the Russian Federation, federal ministers, other heads of federal executive bodies shall be prohibited to open and have accounts (deposits), keep money in cash and valuables in foreign banks located outside the territory of the Russian Federation*.",
+      "Article 61\n1. A citizen of the Russian Federation may not be deported from Russia or extradited to another State.\n2. The Russian Federation shall guarantee its citizens protection and patronage abroad.",
+      "Article 71\nr) federal state service; establishing restrictions on occupancy of state and municipal positions, positions in state and municipal service, including restrictions relating to the availability of citizenship of a foreign state or residence permit or another document confirming the right of a Russian Federation citizen to permanently reside on the territory of a foreign state, and also restrictions relating to the opening and availability of accounts (deposits), the safekeeping of money in cash and valuables in foreign banks located outside the territory of the Russian Federation*."
+    ],
+    "articles": [
+      "27",
+      "63",
+      "110",
+      "61",
+      "71"
+    ],
+    "faithfulness": 0.667,
+    "answer_relevancy": 0.765,
+    "context_precision": 1.0,
+    "context_recall": 0.667,
+    "answer_correctness": 0.865,
+    "MRR": 1.0
+  },
+  {
+    "question": "Can I choose my own religion?",
+    "reference": "Yes. Everyone shall be guaranteed the freedom of conscience, the freedom of religion, including the right to profess individually or together with others any religion or to profess no religion at all.",
+    "answer": "Yes. The Constitution guarantees the freedom of conscience and religion, including the right to choose any religion or to profess no religion at all (Article 28).",
+    "contexts": [
+      "Article 28\nEveryone shall be guaranteed the freedom of conscience, the freedom of religion, including the right to profess individually or together with others any religion or to profess no religion at all, to freely choose, possess and disseminate religious and other views and act according to them.",
+      "Article 26\n1. Everyone shall have the right to determine and indicate his nationality. No one may be forced to determine and indicate his or her nationality.\n2. Everyone shall have the right to use his or her native language, to a free choice of the language of communication, upbringing, education and creative work.",
+      "Article 29\n1. Everyone shall be guaranteed the freedom of ideas and speech.\n2. Propaganda or agitation instigating social, racial, national or religious hatred and strife shall not be allowed. The propaganda of social, racial, national, religious or linguistic supremacy shall be banned.\n3. No one may be forced to express his views and convictions or to reject them.\n4. Everyone shall have the right to freely look for, receive, transmit, produce and distribute information by any legal means. The list of data comprising state secrets shall be determined by a federal law.",
+      "Article 14\n1. The Russian Federation is a secular state. No state or obligatory religion may be established.\n2. Religious associations shall be separate from the State and shall be equal before the law.",
+      "Article 59\n1. Defence of the Fatherland shall be a duty and obligation of citizens of the Russian Federation.\n2. A citizen shall carry out military service according to the federal law.\n3. A citizen of the Russian Federation shall have the right to replace military service by alternative civilian service if his convictions or religious belief prohibit military service and also in other cases envisaged by the federal law."
+    ],
+    "articles": [
+      "28",
+      "26",
+      "29",
+      "14",
+      "59"
+    ],
+    "faithfulness": 0.833,
+    "answer_relevancy": 0.685,
+    "context_precision": 0.75,
+    "context_recall": 0.5,
+    "answer_correctness": 0.354,
+    "MRR": 1.0
+  },
+  {
+    "question": "Can the government censor the media?",
+    "reference": "No. The freedom of mass communication shall be guaranteed. Censorship shall be banned.",
+    "answer": "No. The Constitution guarantees freedom of mass communication and expressly bans censorship (Article 29).",
+    "contexts": [
+      "Article 29\n5. The freedom of mass communication shall be guaranteed. Censorship shall be banned.",
+      "Article 29\n1. Everyone shall be guaranteed the freedom of ideas and speech.\n2. Propaganda or agitation instigating social, racial, national or religious hatred and strife shall not be allowed. The propaganda of social, racial, national, religious or linguistic supremacy shall be banned.\n3. No one may be forced to express his views and convictions or to reject them.\n4. Everyone shall have the right to freely look for, receive, transmit, produce and distribute information by any legal means. The list of data comprising state secrets shall be determined by a federal law.",
+      "Article 24\n1. The collection, keeping, use and dissemination of information about the private life of a person shall not be allowed without his or her consent.\n2. The bodies of state authority and local self-government, their officials shall ensure for everyone the possibility of acquainting themselves with the documents and materials directly affecting his or her rights and freedoms, unless otherwise provided for by law.",
+      "Article 22\n1. Everyone shall have the right to freedom and personal immunity.\n2. Arrest, detention and remanding in custody shall be allowed only by court decision. Without the court's decision a person may not be detained for a term of more than 48 hours.",
+      "Article 103.1*\nThe Federation Council, the State Duma have the right to exercise parliamentary control, including to send parliamentary inquiries to the heads of state bodies and local government bodies concerning the issues within the cognisance of these bodies and officials. The procedure for exercising parliamentary control shall be defined by federal laws and the rules of the chambers of the Federal Assembly."
+    ],
+    "articles": [
+      "29",
+      "29",
+      "24",
+      "22",
+      "103.1"
+    ],
+    "faithfulness": 0.667,
+    "answer_relevancy": 0.809,
+    "context_precision": 1.0,
+    "context_recall": 0.667,
+    "answer_correctness": 0.962,
+    "MRR": 1.0
+  },
+  {
+    "question": "Do I have the right to gather peacefully for a rally?",
+    "reference": "Yes. Citizens of the Russian Federation shall have the right to assemble peacefully, without weapons, hold rallies, meetings and demonstrations, marches and pickets.",
+    "answer": "Yes. Article 31 states that “Citizens of the Russian Federation shall have the right to assemble peacefully, without weapons, hold rallies, meetings and demonstrations, marches and pickets.” (Article 31)",
+    "contexts": [
+      "Article 31\nCitizens of the Russian Federation shall have the right to assemble peacefully, without weapons, hold rallies, meetings and demonstrations, marches and pickets.",
+      "Article 22\n1. Everyone shall have the right to freedom and personal immunity.\n2. Arrest, detention and remanding in custody shall be allowed only by court decision. Without the court's decision a person may not be detained for a term of more than 48 hours.",
+      "Article 29\n1. Everyone shall be guaranteed the freedom of ideas and speech.\n2. Propaganda or agitation instigating social, racial, national or religious hatred and strife shall not be allowed. The propaganda of social, racial, national, religious or linguistic supremacy shall be banned.\n3. No one may be forced to express his views and convictions or to reject them.\n4. Everyone shall have the right to freely look for, receive, transmit, produce and distribute information by any legal means. The list of data comprising state secrets shall be determined by a federal law.",
+      "Article 37\n4. Recognition shall be given to the right to individual and collective labour disputes with the use of methods for their resolution provided for in federal laws, including the right to strike.\n5. Everyone shall have the right to rest and leisure. Those working under labour contracts shall be guaranteed a fixed duration of working time, days off and holidays, and annual paid leave provided for in federal laws.",
+      "Article 114\nf) implement measures to ensure the rule of law, human rights and freedoms, protection of property and public order, and control of crime;\nf.1) take measures for supporting civic society institutions, including non-profit organisations, make sure they participate in the elaboration and implementation of the state policy*;\nf.2) take measures for supporting voluntary (volunteers') activities*;\nf.3) assist in the development of entrepreneurship and private initiative*;"
+    ],
+    "articles": [
+      "31",
+      "22",
+      "29",
+      "37",
+      "114"
+    ],
+    "faithfulness": 0.857,
+    "answer_relevancy": 0.655,
+    "context_precision": 1.0,
+    "context_recall": 0.5,
+    "answer_correctness": 0.94,
+    "MRR": 1.0
+  },
+  {
+    "question": "Can I be denied access to information about my rights?",
+    "reference": "No. Bodies of state authority and local self-government shall ensure for everyone the possibility of acquainting themselves with the documents and materials directly affecting his or her rights and freedoms.",
+    "answer": "According to the Constitution, the state authorities and local self‑government must ensure that everyone can acquaint themselves with the documents and materials that directly affect his or her rights and freedoms, **unless a law provides otherwise** (Article 24(2)). Therefore, you may not be denied access to information about your rights except in the cases where a specific law permits such a restriction.",
+    "contexts": [
+      "Article 24\n1. The collection, keeping, use and dissemination of information about the private life of a person shall not be allowed without his or her consent.\n2. The bodies of state authority and local self-government, their officials shall ensure for everyone the possibility of acquainting themselves with the documents and materials directly affecting his or her rights and freedoms, unless otherwise provided for by law.",
+      "Article 29\n1. Everyone shall be guaranteed the freedom of ideas and speech.\n2. Propaganda or agitation instigating social, racial, national or religious hatred and strife shall not be allowed. The propaganda of social, racial, national, religious or linguistic supremacy shall be banned.\n3. No one may be forced to express his views and convictions or to reject them.\n4. Everyone shall have the right to freely look for, receive, transmit, produce and distribute information by any legal means. The list of data comprising state secrets shall be determined by a federal law.",
+      "Article 22\n1. Everyone shall have the right to freedom and personal immunity.\n2. Arrest, detention and remanding in custody shall be allowed only by court decision. Without the court's decision a person may not be detained for a term of more than 48 hours.",
+      "Article 23\n1. Everyone shall have the right to the inviolability of private life, personal and family secrets, the protection of one's honour and good name.\n2. Everyone shall have the right to privacy of correspondence, of telephone conversations, postal, telegraph and other messages. Limitations of this right shall be allowed only by court decision.",
+      "Article 48\n1. Everyone shall be guaranteed the right to qualified legal assistance. In cases envisaged by law the legal assistance shall be free.\n2. Any person detained, taken into custody or accused of committing a crime shall have the right to receive the assistance of a lawyer (counsel for the defence) from the moment of detention, confinement in custody or facing charges accordingly."
+    ],
+    "articles": [
+      "24",
+      "29",
+      "22",
+      "23",
+      "48"
+    ],
+    "faithfulness": 0.667,
+    "answer_relevancy": 0.695,
+    "context_precision": 1.0,
+    "context_recall": 0.5,
+    "answer_correctness": 0.805,
+    "MRR": 1.0
+  },
+  {
+    "question": "Can I be deported from Russia or extradited to another state?",
+    "reference": "No. A citizen of the Russian Federation may not be deported from Russia or extradited to another State.",
+    "answer": "No. According to Article 61 (1) of the Constitution, a citizen of the Russian Federation may not be deported from Russia or extradited to another State. (Article 61)",
+    "contexts": [
+      "Article 63\n2. In the Russian Federation it shall not be allowed to extradite to other States those people who are persecuted for political convictions, as well as for actions (or inaction) not recognised as a crime in the Russian Federation. The extradition of people accused of a crime, and also the handing over of convicted persons to serve sentences in other States shall be carried out on the basis of the federal law or the international agreement of the Russian Federation.",
+      "Article 61\n1. A citizen of the Russian Federation may not be deported from Russia or extradited to another State.\n2. The Russian Federation shall guarantee its citizens protection and patronage abroad.",
+      "Article 27\n1. Everyone who legally stays in the territory of the Russian Federation shall have the right to free travel, choice of place of stay or residence.\n2. Everyone may freely leave the Russian Federation. Citizens of the Russian Federation shall have the right to freely return to the Russian Federation.",
+      "Article 71\nr) federal state service; establishing restrictions on occupancy of state and municipal positions, positions in state and municipal service, including restrictions relating to the availability of citizenship of a foreign state or residence permit or another document confirming the right of a Russian Federation citizen to permanently reside on the territory of a foreign state, and also restrictions relating to the opening and availability of accounts (deposits), the safekeeping of money in cash and valuables in foreign banks located outside the territory of the Russian Federation*.",
+      "Article 129*\n2. Eligible for positions of procurators shall be Russian Federation citizens who do not have the citizenship of a foreign state or a residence permit or another document confirming the Russian Federation citizens' right to permanently reside on the territory of a foreign state. In the procedure provided for in federal law the procurators shall not be allowed to open and have accounts (deposits), as well as keep monetary funds and valuables with foreign banks located outside the territory of the Russian Federation."
+    ],
+    "articles": [
+      "63",
+      "61",
+      "27",
+      "71",
+      "129"
+    ],
+    "faithfulness": 0.75,
+    "answer_relevancy": 0.942,
+    "context_precision": 1.0,
+    "context_recall": 0.5,
+    "answer_correctness": 0.979,
+    "MRR": 0.5
+  }
+]

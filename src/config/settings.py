@@ -43,5 +43,9 @@ class Settings(BaseSettings):
     llm_timeout_sec: float = 60.0
     llm_max_retries: int = 3
 
+    # RAGAS evaluation: judge model (Groq) and pause between questions (rate limits)
+    ragas_llm_model: str = "openai/gpt-oss-120b"
+    ragas_delay_sec: float = 2.0
+
 
 settings = Settings()
